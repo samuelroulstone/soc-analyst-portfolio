@@ -1,0 +1,17 @@
+cat > .gitignore << 'EOF'
+# Secrets and local config
+.env
+*.key
+*.pem
+config.ini
+secrets*
+# Python
+__pycache__/
+*.pyc
+.venv/
+# Live samples and raw captures: publish your analysis, not the samples
+samples/
+*.pcap
+*.pcapng
+*.exe
+EOF
